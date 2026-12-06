@@ -1,6 +1,6 @@
 {
   "name": "structured-log-template-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Splits printf log format strings into literal text and named field placeholders.",
   "type": "module",
   "main": "src/index.js",
